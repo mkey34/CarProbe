@@ -1,0 +1,9 @@
+Package: com.example.carprobe
+Name: CarProbe
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Description: Dump CarPlay classes for split-screen development
+Maintainer: me
+Author: me
+Section: Tweaks
+Depends: mobilesubstrate
